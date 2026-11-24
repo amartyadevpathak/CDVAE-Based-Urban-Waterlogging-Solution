@@ -1,0 +1,4 @@
+- data=mp_20
+- expname=monsoon_debug
+- model.predict_property=True
+- train.pl_trainer.fast_dev_run=True

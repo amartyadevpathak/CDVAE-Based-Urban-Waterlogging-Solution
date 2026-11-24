@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KLiScIClO4F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.26566536
+_cell_length_b   5.57210146
+_cell_length_c   7.27455187
+_cell_angle_alpha   87.95134205
+_cell_angle_beta   87.43584708
+_cell_angle_gamma   89.93886555
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLiScIClO4F
+_chemical_formula_sum   'K1 Li1 Sc1 I1 Cl1 O4 F1'
+_cell_volume   213.09130277
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.57220817  0.15630096  0.41412699  1
+  I  I1  1  0.33821964  0.37833610  0.91523170  1
+  O  O2  1  0.19860516  0.89093679  0.61708212  1
+  O  O3  1  0.18776342  0.89690393  0.20905489  1
+  O  O4  1  0.81921345  0.53164285  0.22885208  1
+  Sc  Sc5  1  0.01393118  0.70447844  0.41742676  1
+  O  O6  1  0.81487101  0.52868831  0.62397534  1
+  F  F7  1  0.26960540  0.45201060  0.41612807  1
+  Cl  Cl8  1  0.68780333  0.02485502  0.92710900  1
+  Li  Li9  1  0.00801584  0.71020764  0.92116785  1

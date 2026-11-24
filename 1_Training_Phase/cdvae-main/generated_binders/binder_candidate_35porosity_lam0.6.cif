@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_K2InHg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.50177618
+_cell_length_b   8.58699801
+_cell_length_c   9.47040939
+_cell_angle_alpha   53.79385948
+_cell_angle_beta   117.62732195
+_cell_angle_gamma   144.30184292
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2InHg
+_chemical_formula_sum   'K2 In1 Hg1'
+_cell_volume   134.00416661
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.01220858  0.71501666  0.04915978  1
+  K  K1  1  0.21131086  0.94255167  0.31465200  1
+  K  K2  1  0.95877665  0.52009362  0.81114268  1
+  In  In3  1  0.61083001  0.24815068  0.55609840  1

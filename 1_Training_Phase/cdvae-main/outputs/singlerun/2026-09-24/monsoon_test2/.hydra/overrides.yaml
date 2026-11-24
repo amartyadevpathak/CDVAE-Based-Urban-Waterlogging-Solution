@@ -1,0 +1,3 @@
+- data=mp_20
+- train.pl_trainer.fast_dev_run=True
+- expname=monsoon_test2

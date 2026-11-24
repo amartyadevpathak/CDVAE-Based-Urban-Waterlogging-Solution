@@ -1,0 +1,3 @@
+- data=mp_20
+- expname=monsoon_production
+- model.predict_property=True

@@ -1,0 +1,4 @@
+- data=mp_20
+- expname=monsoon_production
+- model.predict_property=True
+- resume_ckpt='C:\Users\AMARTYA\OneDrive\Desktop\road_material_ai\isef\cdvae-main\outputs\singlerun\2026-09-25\monsoon_production\epoch=55-step=93400.ckpt'
