@@ -1,0 +1,6 @@
+# Weights & Biases experiment logs
+**/wandb/
+*.wandb
+
+# Regenerable PyTorch cache files
+*.cache.pt*.ckpt
