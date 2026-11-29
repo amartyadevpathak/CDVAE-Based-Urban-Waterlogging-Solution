@@ -4,3 +4,5 @@
 
 # Regenerable PyTorch cache files
 *.cache.pt*.ckpt
+
+~$*
